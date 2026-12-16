@@ -53,3 +53,5 @@ The Excel workbook contains employee data and a separate calculations sheet for 
 
 ## Conclusion
 This project demonstrates how Microsoft Excel can be used to analyze HR data, understand employee attrition, explore workforce patterns, and generate insights to support HR decision-making.
+
+![HR Dashboard](hr-dashboard.png)
